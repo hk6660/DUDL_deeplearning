@@ -15,7 +15,7 @@ This repository contains my notes, code implementations, and Jupyter notebooks w
 ├── .gitignore
 ├── LICENSE
 └── README.md
-
+```
 ## Attribution & Credits
 
 All course concepts, structure, and original problem statements belong to **Mike X Cohen**, creator of the Udemy course *"A Deep Understanding of Deep Learning"*.
